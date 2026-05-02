@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+.card:hover {
+    transition-property: all;
+    transition-duration: 1s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
